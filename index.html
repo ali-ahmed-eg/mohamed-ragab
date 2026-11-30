@@ -29,7 +29,7 @@ window.instinctFile = Object.freeze({
 </script>
 <script>
 (function(){
-var parts=['main.1.js','main.2.js','main.3.js','main.4.js'],assets=['assets_m.json','assets_a.json','assets_f.json'];
+var parts=['main.01.js','main.02.js','main.03.js','main.04.js','main.05.js','main.06.js','main.07.js','main.08.js','main.09.js'],assets=['assets_m.json','assets_a.json','assets_f.json'];
 var jobs=parts.map(function(f){return fetch('./'+f).then(function(r){return r.text();});}).concat(assets.map(function(f){return fetch('./'+f).then(function(r){return r.json();});}));
 Promise.all(jobs).then(function(rs){
   var code=rs.slice(0,parts.length).join('');
